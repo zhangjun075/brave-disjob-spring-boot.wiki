@@ -1,5 +1,6 @@
 Welcome to the brave-disjob-spring-boot wiki!
 # 框架介绍
+
 ## 功能
 * 与springboot天然集成。
 * 支持任务的分片处理，比如：对于数据库中有100条数据，支持按照机器平均切分，也可以按照round robin的方式来轮训分片。
@@ -7,11 +8,19 @@ Welcome to the brave-disjob-spring-boot wiki!
 * 对于任务的失败重试等策略，目前不支持，后续可以增加。
 * 对于节点的权重，支持后续的扩展。
 
+## 架构图
+//待补充
+
 ## 版本
 第一版本Angle.M1。里程碑版本。
 第二版本Angle.M2。20191007
 
 ## 使用说明
+
+* 主运行线程 + 工作线程模式。
+* 如果需要分片：需要同时具备worker和dispatcher
+* 如果只是抢占式运行：只需要dispatcher即可。
+
 * 对于pom文件，需要具备以下
 ```$xslt
 	<dependency>
