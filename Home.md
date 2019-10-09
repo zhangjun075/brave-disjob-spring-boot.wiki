@@ -24,8 +24,8 @@ brave-disjob-spring-boot主要支持任务的抢占(分布式方式)、任务的
 ![架构图](https://github.com/zhangjun075/brave-disjob-spring-boot/blob/master/image/arch1.png)
 
 ## 版本
-第一版本Angle.M1。里程碑版本。
-第二版本Angle.M2。20191007
+* 第一版本Angle.M1。里程碑版本。
+* 第二版本Angle.M2。20191007
 
 ## 使用说明
 
