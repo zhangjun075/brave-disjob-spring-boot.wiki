@@ -20,6 +20,7 @@ brave-disjob-spring-boot主要支持任务的抢占(分布式方式)、任务的
 * 对于节点的权重，支持后续的扩展(待升级)。
 
 ## 架构图
+灰色部分暂时不支持。
 ![架构图](https://github.com/zhangjun075/brave-disjob-spring-boot/blob/master/image/arch1.png)
 
 ## 版本
